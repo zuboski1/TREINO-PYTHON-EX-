@@ -1,0 +1,5 @@
+numero = int(input("Digite um numero inteiro: ")) 
+print('Escolha uma das bases para conversao: ') 
+print("[ 1 ] converter para numero BINARIO") 
+print("[ 2 ] converter para numero OCTAL")  
+print("[ 3 ] converter para numero HEXADECIMAL")  

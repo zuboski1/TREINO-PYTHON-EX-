@@ -1,0 +1,86 @@
+
+#include <stdio.h>
+
+int main(void)
+{
+    // Produto 1
+    float precoAntigo1, precoAtual1;
+    float diferenca1, variacao1;
+
+    // Produto 2
+    float precoAntigo2, precoAtual2;
+    float diferenca2, variacao2;
+
+    // Produto 3
+    float precoAntigo3, precoAtual3;
+    float diferenca3, variacao3;
+
+    // Entrada dos precos
+    printf("=== PRODUTO 1 ===\n");
+    printf("Digite o preco antigo: ");
+    scanf("%f", &precoAntigo1);
+
+    printf("Digite o preco atual: ");
+    scanf("%f", &precoAtual1);
+
+    // Calculos do produto 1
+    diferenca1 = precoAtual1 - precoAntigo1;
+    variacao1 = (diferenca1 / precoAntigo1) * 100;
+
+    printf("\nDiferenca: R$ %.2f\n", diferenca1);
+    printf("Variacao: %.2f%%\n", variacao1);
+
+    if (diferenca1 > 0) {
+        printf("Situacao: AUMENTO\n");
+    } else if (diferenca1 < 0) {
+        printf("Situacao: QUEDA\n");
+    } else {
+        printf("Situacao: ESTAVEL\n");
+    }
+
+    // Produto 2
+    printf("\n=== PRODUTO 2 ===\n");
+    printf("Digite o preco antigo: ");
+    scanf("%f", &precoAntigo2);
+
+    printf("Digite o preco atual: ");
+    scanf("%f", &precoAtual2);
+
+    diferenca2 = precoAtual2 - precoAntigo2;
+    variacao2 = (diferenca2 / precoAntigo2) * 100;
+
+    printf("\nDiferenca: R$ %.2f\n", diferenca2);
+    printf("Variacao: %.2f%%\n", variacao2);
+
+    if (diferenca2 > 0) {
+        printf("Situacao: AUMENTO\n");
+    } else if (diferenca2 < 0) {
+        printf("Situacao: QUEDA\n");
+    } else {
+        printf("Situacao: ESTAVEL\n");
+    }
+
+    // Produto 3
+    printf("\n=== PRODUTO 3 ===\n");
+    printf("Digite o preco antigo: ");
+    scanf("%f", &precoAntigo3);
+
+    printf("Digite o preco atual: ");
+    scanf("%f", &precoAtual3);
+
+    diferenca3 = precoAtual3 - precoAntigo3;
+    variacao3 = (diferenca3 / precoAntigo3) * 100;
+
+    printf("\nDiferenca: R$ %.2f\n", diferenca3);
+    printf("Variacao: %.2f%%\n", variacao3);
+
+    if (diferenca3 > 0) {
+        printf("Situacao: AUMENTO\n");
+    } else if (diferenca3 < 0) {
+        printf("Situacao: QUEDA\n");
+    } else {
+        printf("Situacao: ESTAVEL\n");
+    }
+
+    return 0;
+}
