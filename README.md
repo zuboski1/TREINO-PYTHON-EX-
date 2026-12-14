@@ -1,2 +1,5 @@
 # TREINO PYTHON (EX)
-Python
+Python  
+treino vscoode 
+
+
